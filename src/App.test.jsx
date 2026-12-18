@@ -15,6 +15,6 @@ describe('App Component', () => {
     const button = screen.getByRole('button')
     expect(button).toHaveTextContent('Deployments Tested: 0')
     fireEvent.click(button)
-        expect(button).toHaveTextContent('Deployments Tested: 999')
+            expect(button).toHaveTextContent('Deployments Tested: 1')
   })
 })
