@@ -6,7 +6,7 @@ export function App() {
   return (
     <main style={{ fontFamily: 'sans-serif', textAlign: 'center', marginTop: '4rem' }}>
       <h1>Cloud Computing CI/CD Demo</h1>
-      <p data-testid="release-version">Version: v1.0</p>
+      <p data-testid="release-version">Version: v2.0 (Auto-Deployed via Jenkins!)</p>
       <button type="button" onClick={() => setCount((c) => c + 1)}>
         Deployments Tested: {count}
       </button>
